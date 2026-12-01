@@ -1,7 +1,7 @@
 <h1>ExpNo 7 : Implement Alpha-beta pruning of Minimax Search Algorithm for a Simple TIC-TAC-TOE game</h1> 
-<h3> Date: 25/11/2026
-<h3>Name: AJIN A  </h3>
-<h3>Register Number: 212224230011         </h3>
+<h3> Date: 29/11/2026
+<h3>Name: RITHIKA N </h3>
+<h3>Register Number: 212223230172         </h3>
 <H3>Aim:</H3>
 <p>
 Implement Alpha-beta pruning of Minimax Search Algorithm for a Simple TIC-TAC-TOE game
